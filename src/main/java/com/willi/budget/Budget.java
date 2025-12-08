@@ -1,4 +1,4 @@
-﻿package com.willi.budget;
+package com.willi.budget;
 
 import java.util.ArrayList;
 import java.util.List;
