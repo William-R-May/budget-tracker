@@ -1,3 +1,5 @@
+﻿package com.willi.budget;
+
 import java.time.LocalDate;
 
 public class Goal {
@@ -27,3 +29,4 @@ public class Goal {
                " | Deadline: " + deadline;
     }
 }
+

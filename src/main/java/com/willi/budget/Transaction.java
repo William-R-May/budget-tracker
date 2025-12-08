@@ -1,3 +1,5 @@
+﻿package com.willi.budget;
+
 import java.time.LocalDate;
 
 public class Transaction {
@@ -31,3 +33,4 @@ public class Transaction {
                " (" + category + ") on " + date + " | Notes: " + notes;
     }
 }
+

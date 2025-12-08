@@ -1,3 +1,5 @@
+﻿package com.willi.budget;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -53,3 +55,4 @@ public class Budget {
                " | Monthly Limit: $" + monthlyLimit;
     }
 }
+
