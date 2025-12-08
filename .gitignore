@@ -4,3 +4,9 @@
 *.class
 *.log
 *.iml
+# Ignore compiled classes and accidental backups
+*.class
+java__*.java
+/target/
+/bin/
+/out/
